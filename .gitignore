@@ -1,2 +1,16 @@
-data/raw/
+# environment
 .venv/
+__pycache__/
+*.pyc
+
+# data (large / re-downloadable)
+data/raw/
+data/processed/
+
+# notebooks & editors
+.ipynb_checkpoints/
+.vscode/
+
+# secrets / OS junk
+.env
+.DS_Store
