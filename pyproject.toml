@@ -1,5 +1,5 @@
 [project]
-name = "final-project"
+name = "arxiv-equation-miner"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -9,7 +9,7 @@ dependencies = [
 ]
 
 [project.scripts]
-final-project = "final_project:main"
+arxiv-equation-miner = "arxiv-equation-miner:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
