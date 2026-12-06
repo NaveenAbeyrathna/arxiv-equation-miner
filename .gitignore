@@ -6,6 +6,7 @@ __pycache__/
 # data (large / re-downloadable)
 data/raw/
 data/processed/
+data/interim/
 
 # notebooks & editors
 .ipynb_checkpoints/
