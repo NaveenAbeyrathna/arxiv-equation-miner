@@ -14,4 +14,4 @@ data/interim/
 
 # secrets / OS junk
 .env
-.DS_Store
+.DS_Storedata/interim/
