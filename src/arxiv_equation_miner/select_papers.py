@@ -77,8 +77,19 @@ class PaperSelector:
         
     
     def has_equation(self, tex):
+        clean_lines = []
+        for line in tex.split("\n"):
+            if "%" in line:
+                line = line.split("%")[0] # skip macro def,\[ inside them is not an eq
+
+            if "\\def" in line or "\\newcommand" in line:
+                continue
+            clean_lines.append(line)
+        clean = "\n".join(clean_lines)
+        clean = clean.replace("\\\\[", "") # remove line-spacing like \\[2pt], not an eq
+
         for marker in EQUATION_MARKERS:
-            if marker in tex:
+            if marker in clean:
                 return True
         return False
 
@@ -143,7 +154,7 @@ def broad_area(category):
 def run():
 
     selector = PaperSelector(
-        ids_file=config.DATA_DIR / "all_ids.txt",
+        ids_file=config.DATA_DIR / "all_papers_w26.txt",
         raw_dir=config.RAW_DIR,
         seed=config.SEED,
         delay=config.DELAY,

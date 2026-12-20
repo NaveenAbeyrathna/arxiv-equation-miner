@@ -1,24 +1,202 @@
 {
+  "2009.08308": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2112.10953": {
+    "primary": "cs.SI",
+    "area": "cs"
+  },
+  "2308.00190": {
+    "primary": "math.OC",
+    "area": "math"
+  },
+  "2101.02961": {
+    "primary": "cond-mat.mes-hall",
+    "area": "physics"
+  },
+  "2009.09590": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "1910.10370": {
+    "primary": "cond-mat.str-el",
+    "area": "physics"
+  },
+  "2503.05613": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "2111.14609": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "1908.06063": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "1902.03190": {
+    "primary": "cs.CL",
+    "area": "cs"
+  },
+  "2304.06766": {
+    "primary": "q-bio.PE",
+    "area": "q-bio"
+  },
+  "2305.17375": {
+    "primary": "cs.AI",
+    "area": "cs"
+  },
+  "1012.5547": {
+    "primary": "q-bio.MN",
+    "area": "q-bio"
+  },
+  "1802.04314": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2406.19272": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "2408.11686": {
+    "primary": "stat.ML",
+    "area": "stat"
+  },
+  "1504.02046": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2508.06377": {
+    "primary": "stat.ML",
+    "area": "stat"
+  },
+  "2412.00452": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "1807.04881": {
+    "primary": "cs.CG",
+    "area": "cs"
+  },
+  "1806.08018": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
   "2202.00728": {
     "primary": "cs.LG",
-    "all": [
-      "cs.LG"
-    ],
     "area": "cs"
+  },
+  "1506.01137": {
+    "primary": "q-bio.PE",
+    "area": "q-bio"
+  },
+  "1506.03542": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2307.14223": {
+    "primary": "cs.LO",
+    "area": "cs"
+  },
+  "1712.00164": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "2209.12987": {
+    "primary": "cs.CR",
+    "area": "cs"
+  },
+  "2201.01246": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2107.04235": {
+    "primary": "eess.AS",
+    "area": "eess"
+  },
+  "2111.04570": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "1712.08012": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2405.20882": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "1804.03800": {
+    "primary": "physics.optics",
+    "area": "physics"
   },
   "2501.13394": {
     "primary": "cs.LG",
-    "all": [
-      "cs.LG",
-      "cs.AI"
-    ],
+    "area": "cs"
+  },
+  "2403.18637": {
+    "primary": "eess.IV",
+    "area": "eess"
+  },
+  "1010.3125": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2302.11742": {
+    "primary": "cond-mat.str-el",
+    "area": "physics"
+  },
+  "1011.0246": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2306.05357": {
+    "primary": "cs.CV",
+    "area": "cs"
+  },
+  "1905.12760": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "1907.04729": {
+    "primary": "math.CO",
+    "area": "math"
+  },
+  "2103.11349": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "1710.07319": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "2407.07904": {
+    "primary": "math.DS",
+    "area": "math"
+  },
+  "2208.04382": {
+    "primary": "q-fin.PM",
+    "area": "q-fin"
+  },
+  "2412.15917": {
+    "primary": "cs.LG",
+    "area": "cs"
+  },
+  "2505.21671": {
+    "primary": "cs.AI",
+    "area": "cs"
+  },
+  "2508.11191": {
+    "primary": "quant-ph",
+    "area": "physics"
+  },
+  "2402.12535": {
+    "primary": "cs.LG",
     "area": "cs"
   },
   "2407.06787": {
     "primary": "quant-ph",
-    "all": [
-      "quant-ph"
-    ],
     "area": "physics"
   }
 }
