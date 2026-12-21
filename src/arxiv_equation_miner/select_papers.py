@@ -43,7 +43,10 @@ class PaperSelector:
 
     
     def download_source(self, paper_id):
-        """returns the paper's LaTeX as one string, or None if it fails."""
+        """
+        returns the paper's LaTeX as one string, or None if it fails.
+        
+        """
         
         url = "https://export.arxiv.org/e-print/" + paper_id
         response = requests.get(url, timeout=60)
@@ -55,7 +58,9 @@ class PaperSelector:
 
     def read_tex(self, data):
         """
-        source is either a tar archive or a single gzipped .tex file."""
+        source is either a tar archive or a single gzipped .tex file.
+        
+        """
         
         try:
             archive = tarfile.open(fileobj=io.BytesIO(data))
